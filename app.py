@@ -14,5 +14,8 @@ def emiplan():
 @app.route('/profile')
 def profile():
     return "Profile"
+@app.route('/admin')
+def admin():
+    return "Admin control"
 if __name__ == '__main__':
     app.run(debug=True)
