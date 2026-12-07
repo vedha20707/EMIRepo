@@ -11,5 +11,8 @@ def repayment():
 @app.route('/emiplan')
 def emiplan():
     return "EMI Plan"
+@app.route('/profile')
+def profile():
+    return "Profile"
 if __name__ == '__main__':
     app.run(debug=True)
