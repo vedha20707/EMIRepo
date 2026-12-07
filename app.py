@@ -17,5 +17,8 @@ def profile():
 @app.route('/admin')
 def admin():
     return "Admin control"
+@app.route('/loan')
+def loan():
+    return "Loan tracking"
 if __name__ == '__main__':
     app.run(debug=True)
