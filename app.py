@@ -14,11 +14,5 @@ def emiplan():
 @app.route('/profile')
 def profile():
     return "Profile"
-@app.route('/admin')
-def admin():
-    return "Admin control"
-@app.route('/loan')
-def loan():
-    return "Loan tracking"
 if __name__ == '__main__':
     app.run(debug=True)
