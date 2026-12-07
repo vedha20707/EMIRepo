@@ -5,14 +5,5 @@ def home():
 @app.route('/health')
 def health():
     return "Active"
-@app.route('/repayment')
-def repayment():
-    return "Repayment"
-@app.route('/emiplan')
-def emiplan():
-    return "EMI Plan"
-@app.route('/profile')
-def profile():
-    return "Profile"
 if __name__ == '__main__':
     app.run(debug=True)
